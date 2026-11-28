@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Akash Anand, Postdoctoral Researcher, UW–Madison</title>
+<meta name="description" content="Akash Anand is a postdoctoral researcher and NASA FINESST Fellow in the SILVIS Lab at the University of Wisconsin–Madison, using satellite data and explainable AI to map where species live and why." />
+<meta name="author" content="Akash Anand" />
+<link rel="canonical" href="https://anand97aakash.github.io/" />
+<meta name="theme-color" content="#2f6b4f" />
+
+<!-- Favicon: a small habitat "pixel patch" with an occurrence point (inline SVG, no asset file) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='0' y='0' width='25' height='25' fill='%233b7d57'/%3E%3Crect x='25' y='0' width='25' height='25' fill='%233b7d57'/%3E%3Crect x='50' y='0' width='25' height='25' fill='%235a9a6e'/%3E%3Crect x='75' y='0' width='25' height='25' fill='%2386b889'/%3E%3Crect x='0' y='25' width='25' height='25' fill='%232f6b4f'/%3E%3Crect x='25' y='25' width='25' height='25' fill='%235a9a6e'/%3E%3Crect x='50' y='25' width='25' height='25' fill='%2386b889'/%3E%3Crect x='75' y='25' width='25' height='25' fill='%235a9a6e'/%3E%3Crect x='0' y='50' width='25' height='25' fill='%2386b889'/%3E%3Crect x='25' y='50' width='25' height='25' fill='%23b4d2a8'/%3E%3Crect x='50' y='50' width='25' height='25' fill='%232f6b4f'/%3E%3Crect x='75' y='50' width='25' height='25' fill='%231f4a37'/%3E%3Crect x='0' y='75' width='25' height='25' fill='%233b7d57'/%3E%3Crect x='25' y='75' width='25' height='25' fill='%23b4d2a8'/%3E%3Crect x='50' y='75' width='25' height='25' fill='%2386b889'/%3E%3Crect x='75' y='75' width='25' height='25' fill='%232f6b4f'/%3E%3Ccircle cx='50' cy='50' r='13' fill='white'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%231c2521'/%3E%3C/svg%3E" />
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Akash Anand, Postdoctoral Researcher &amp; NASA FINESST Fellow" />
+<meta property="og:description" content="Satellites and explainable AI for mapping biodiversity and guiding conservation. SILVIS Lab, University of Wisconsin–Madison." />
+<meta property="og:url" content="https://anand97aakash.github.io/" />
+<meta property="og:image" content="https://anand97aakash.github.io/assets/lake2b.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Akash Anand, Postdoctoral Researcher &amp; NASA FINESST Fellow" />
+<meta name="twitter:description" content="Satellites and explainable AI for mapping biodiversity and guiding conservation. SILVIS Lab, UW–Madison." />
+<meta name="twitter:image" content="https://anand97aakash.github.io/assets/lake2b.jpg" />
+
+<!-- Structured data so search engines understand who this page is about -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Akash Anand",
+  "url": "https://anand97aakash.github.io/",
+  "image": "https://anand97aakash.github.io/assets/akash_profilepic.jpg",
+  "jobTitle": "Postdoctoral Researcher and NASA FINESST Fellow",
+  "email": "mailto:aanand37@wisc.edu",
+  "worksFor": {"@type": "CollegeOrUniversity", "name": "University of Wisconsin–Madison", "department": "Department of Forest and Wildlife Ecology"},
+  "alumniOf": [
+    {"@type": "CollegeOrUniversity", "name": "University of Wisconsin–Madison"},
+    {"@type": "CollegeOrUniversity", "name": "Central University of Jharkhand"}
+  ],
+  "knowsAbout": ["Species distribution modeling", "Explainable AI", "Remote sensing", "Biodiversity conservation", "Deep learning", "Hyperspectral imaging"],
+  "sameAs": [
+    "https://scholar.google.com/citations?hl=en&user=U-a5V24AAAAJ",
+    "https://orcid.org/0000-0003-1086-5676",
+    "https://www.researchgate.net/profile/Akash-Anand-8",
+    "https://github.com/anand97aakash",
+    "https://www.linkedin.com/in/akash-anand-62a7b7112/"
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<style>
+  /* ---------- Tokens ---------- */
+  :root{
+    --page:#eef0ec;        /* lichen grey behind the page */
+    --shell:#ffffff;
+    --ink:#1c2521;         /* green-black text */
+    --muted:#5b6761;
+    --line:#dde2dc;
+    --forest:#2f6b4f;      /* brand accent */
+    --forest-deep:#234f3a;
+    --forest-wash:#e8f0ea;
+    --lake:#2d5f78;        /* second accent, used sparingly */
+    --lake-wash:#e5eef3;
+    --serif:'Newsreader',Georgia,'Times New Roman',serif;
+    --sans:'Public Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    --maxw:1100px;
+    --sidebar:290px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;background:var(--page);color:var(--ink);
+    font-family:var(--sans);font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.2;margin:0;letter-spacing:-.005em;}
+  p{margin:0 0 1rem;}
+  a{color:var(--forest);text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:transparent;transition:text-decoration-color .15s;}
+  a:hover{text-decoration-color:currentColor;}
+  :focus-visible{outline:2px solid var(--forest);outline-offset:3px;border-radius:3px;}
+  code{font-size:.85em;background:var(--page);padding:.1em .4em;border-radius:4px;overflow-wrap:anywhere;}
+  .skip{position:absolute;left:-999px;top:0;background:var(--forest);color:#fff;padding:.6rem 1rem;z-index:10;border-radius:0 0 6px 0;}
+  .skip:focus{left:0;}
+
+  .shell{max-width:var(--maxw);margin:0 auto;background:var(--shell);min-height:100vh;box-shadow:0 0 70px -40px rgba(28,37,33,.35);}
+
+  /* ---------- Banner ---------- */
+  .banner{
+    height:230px;background:#21372c url("assets/lake2b.jpg") center 55%/cover no-repeat;
+  }
+
+  /* ---------- Layout ---------- */
+  .layout{display:grid;grid-template-columns:var(--sidebar) minmax(0,1fr);}
+  .sidebar{padding:0 28px 40px;border-right:1px solid var(--line);}
+  .main{padding:38px 48px 0;min-width:0;}
+
+  /* ---------- Sidebar ---------- */
+  .avatar{
+    display:block;width:136px;height:136px;margin:-68px auto 0;border-radius:50%;
+    object-fit:cover;object-position:center 8%;
+    border:5px solid var(--shell);box-shadow:0 10px 30px -12px rgba(0,0,0,.4);
+    position:relative;background:#cfd8d1;
+  }
+  .profile{text-align:center;padding-top:14px;}
+  .profile h1{font-size:1.65rem;font-weight:500;}
+  .profile .role{font-size:.95rem;font-weight:500;margin-top:.3rem;line-height:1.45;}
+  .affil{font-size:.88rem;color:var(--muted);text-align:center;line-height:1.55;margin:16px 0 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .affil strong{color:var(--ink);font-weight:600;}
+  .links{list-style:none;margin:12px 0 0;padding:0;}
+  .links a{display:flex;align-items:center;gap:11px;padding:7px 10px;border-radius:8px;color:var(--ink);font-size:.9rem;font-weight:500;transition:background .15s,color .15s;}
+  .links a:hover{background:var(--forest-wash);color:var(--forest-deep);text-decoration:none;}
+  .links svg{flex:none;width:17px;height:17px;color:var(--muted);transition:color .15s;}
+  .links a:hover svg{color:var(--forest);}
+
+  /* ---------- Tabs ---------- */
+  .tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-bottom:34px;overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tabs button{
+    font:500 .94rem/1 var(--sans);color:var(--muted);background:none;border:0;
+    padding:12px 14px 15px;cursor:pointer;position:relative;white-space:nowrap;transition:color .15s;
+  }
+  .tabs button:hover{color:var(--ink);}
+  .tabs button[aria-selected="true"]{color:var(--forest);}
+  .tabs button[aria-selected="true"]::after{content:"";position:absolute;left:14px;right:14px;bottom:-1px;height:2px;background:var(--forest);border-radius:2px;}
+  .tabs button:focus-visible{outline-offset:-3px;}
+
+  /* ---------- Panels ---------- */
+  .view[hidden]{display:none;}
+  .view{animation:enter .35s ease both;}
+  @keyframes enter{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+  .view > h2{font-size:2rem;margin-bottom:.55rem;}
+  .intro{color:var(--muted);max-width:62ch;margin-bottom:1.6rem;}
+  .lead{font-family:var(--serif);font-style:italic;font-size:1.36rem;line-height:1.5;margin:0 0 1.6rem;max-width:34em;}
+  .prose{max-width:65ch;}
+  .prose strong{font-weight:600;}
+  h3.sub{font-size:1.32rem;margin:2.6rem 0 .3rem;display:flex;align-items:baseline;gap:.6rem;}
+  h3.sub .count{font-family:var(--sans);font-size:.85rem;font-weight:500;color:var(--muted);}
+  .note{border-left:3px solid var(--forest);background:var(--forest-wash);padding:14px 18px;margin:28px 0 0;max-width:65ch;border-radius:0 8px 8px 0;font-size:.95rem;color:var(--forest-deep);}
+  .note p{margin:0;}
+
+  /* ---------- Dated lists (news, CV, talks) ---------- */
+  .dated{list-style:none;margin:0;padding:0;max-width:72ch;}
+  .dated > li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1.25rem;padding:14px 0;border-top:1px solid var(--line);}
+  .dated > li:last-child{border-bottom:1px solid var(--line);}
+  .dated .when{font-size:.86rem;color:var(--muted);font-weight:500;padding-top:.15rem;}
+  .dated h4{font-family:var(--serif);font-size:1.08rem;font-weight:600;line-height:1.35;margin-bottom:.2rem;}
+  .dated p{font-size:.92rem;color:var(--muted);margin:0;}
+  .dated p + p{margin-top:.2rem;}
+  .dated .amt{color:var(--forest);font-weight:500;white-space:nowrap;}
+  .news > li{padding:11px 0;}
+  .news p{color:var(--ink);font-size:.95rem;}
+
+  /* ---------- Research themes ---------- */
+  .themes{max-width:74ch;}
+  .theme{display:grid;grid-template-columns:72px minmax(0,1fr);gap:1.4rem;padding:1.5rem 0;border-top:1px solid var(--line);}
+  .theme:last-child{border-bottom:1px solid var(--line);}
+  .tile{width:72px;height:72px;border-radius:5px;display:block;}
+  .theme h3{font-size:1.3rem;margin-bottom:.4rem;}
+  .theme p{margin:0 0 .5rem;}
+  .theme .rel{font-size:.88rem;color:var(--muted);margin:0;}
+
+  .tools{list-style:none;margin:0;padding:0;max-width:74ch;}
+  .tools > li{padding:1.2rem 0;border-top:1px solid var(--line);}
+  .tools > li:last-child{border-bottom:1px solid var(--line);}
+  .tools h4{font-family:var(--serif);font-size:1.18rem;font-weight:600;display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .7rem;margin-bottom:.3rem;}
+  .tools h4 .kind{font-family:var(--sans);font-size:.8rem;font-weight:500;color:var(--muted);}
+  .tools p{margin:0 0 .35rem;font-size:.95rem;}
+  .tools .meta{font-size:.88rem;color:var(--muted);}
+
+  /* ---------- Publications ---------- */
+  .filter{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;margin:0 0 .4rem;}
+  .filter button{font:500 .86rem/1 var(--sans);border:0;background:none;color:var(--muted);padding:.5rem .95rem;border-radius:999px;cursor:pointer;}
+  .filter button[aria-pressed="true"]{background:var(--forest);color:#fff;}
+  .filter-status{font-size:.84rem;color:var(--muted);margin:0 0 .5rem;min-height:1.3em;}
+  .yr-group{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:0 1.25rem;padding:1.15rem 0;border-top:1px solid var(--line);max-width:78ch;}
+  .yr-group[hidden]{display:none;}
+  .yr{font-family:var(--serif);font-size:1.2rem;color:var(--muted);line-height:1.3;}
+  .pub + .pub{margin-top:1.05rem;}
+  .pub[hidden]{display:none;}
+  .pub p{margin:0;}
+  .pub-title{font-family:var(--serif);font-size:1.1rem;font-weight:600;line-height:1.35;}
+  .pub-title a{color:var(--ink);}
+  .pub-title a:hover{color:var(--forest);}
+  .authors{font-size:.9rem;color:var(--muted);margin-top:.15rem !important;}
+  .venue{font-size:.9rem;margin-top:.1rem !important;}
+  .venue em{color:var(--forest);}
+  .venue .extra{margin-left:.55rem;font-weight:500;white-space:nowrap;}
+  .me{color:var(--ink);font-weight:600;background:linear-gradient(transparent 60%,var(--forest-wash) 0);}
+  .badge{display:inline-block;font:500 .76rem/1 var(--sans);color:var(--lake);background:var(--lake-wash);padding:.3rem .55rem;border-radius:4px;vertical-align:.12em;margin-left:.3rem;}
+
+  /* ---------- CV ---------- */
+  .cv-btn{display:inline-flex;align-items:center;gap:9px;background:var(--forest);color:#fff;padding:.72rem 1.3rem;border-radius:999px;font-weight:600;font-size:.92rem;margin:.2rem 0 .4rem;}
+  .cv-btn:hover{background:var(--forest-deep);text-decoration:none;}
+  .cv-btn svg{width:17px;height:17px;}
+
+  /* ---------- Contact ---------- */
+  .contact{list-style:none;padding:0;margin:0;max-width:62ch;}
+  .contact li{display:flex;align-items:flex-start;gap:14px;padding:14px 0;border-top:1px solid var(--line);}
+  .contact li:last-child{border-bottom:1px solid var(--line);}
+  .contact svg{width:20px;height:20px;color:var(--forest);flex:none;margin-top:.2rem;}
+
+  footer{margin-top:64px;padding:24px 0 30px;border-top:1px solid var(--line);font-size:.84rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:860px){
+    .layout{grid-template-columns:1fr;}
+    .banner{height:170px;}
+    .sidebar{border-right:0;border-bottom:1px solid var(--line);padding:0 22px 22px;}
+    .affil{border-bottom:0;padding-bottom:4px;}
+    .links{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;}
+    .links a{padding:6px 9px;font-size:.86rem;}
+    .main{padding:12px 22px 0;}
+    .tabs{margin:0 -22px 28px;padding:0 12px;position:sticky;top:0;background:var(--shell);z-index:5;}
+    .tabs button{padding:14px 11px 15px;}
+    .tabs button[aria-selected="true"]::after{left:11px;right:11px;}
+    .view > h2{font-size:1.75rem;}
+    .lead{font-size:1.22rem;}
+    .dated > li{grid-template-columns:1fr;gap:.15rem;}
+    .yr-group{grid-template-columns:1fr;gap:.5rem;}
+    .theme{grid-template-columns:56px minmax(0,1fr);gap:1rem;}
+    .tile{width:56px;height:56px;}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{animation:none !important;transition:none !important;}
+  }
+
+  /* Print / save-as-PDF: show every section, drop the chrome */
+  @media print{
+    body{background:#fff;}
+    .shell{box-shadow:none;max-width:none;}
+    .banner,.tabs,.filter,.filter-status,.skip{display:none !important;}
+    .layout{grid-template-columns:1fr;}
+    .sidebar{border:0;}
+    .avatar{margin-top:0;}
+    .view,.view[hidden],.pub[hidden],.yr-group[hidden]{display:block !important;animation:none;}
+    .view{page-break-before:always;}
+    #home{page-break-before:auto;}
+    a{color:var(--ink);}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <div class="banner" role="presentation"></div>
+
+  <div class="layout">
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+      <img class="avatar" src="assets/akash_profilepic.jpg" alt="Portrait of Akash Anand" width="136" height="136" />
+      <div class="profile">
+        <h1>Akash Anand</h1>
+        <div class="role">Postdoctoral Researcher &amp;<br/>NASA FINESST Fellow</div>
+      </div>
+      <p class="affil">
+        <a href="https://silvis.forest.wisc.edu/" target="_blank" rel="noopener">SILVIS Lab</a><br/>
+        Dept. of Forest &amp; Wildlife Ecology<br/>
+        <strong>University of Wisconsin–Madison</strong>
+      </p>
+      <ul class="links">
+        <li><a href="https://scholar.google.com/citations?hl=en&amp;user=U-a5V24AAAAJ" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3L1 9l11 6 9-4.9V17h2V9L12 3zM5 13.2V17l7 3.8L19 17v-3.8l-7 3.8-7-3.8z"/></svg>Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0003-1086-5676" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM8.5 7.2a1 1 0 110 2 1 1 0 010-2zM7.6 10.4h1.8v6.4H7.6v-6.4zm3.1 0h3.1c2.2 0 3.6 1.4 3.6 3.2 0 1.9-1.4 3.2-3.7 3.2h-3v-6.4zm1.8 1.5v3.4h1.1c1.2 0 2-.6 2-1.7 0-1-.7-1.7-2-1.7h-1.1z"/></svg>ORCID</a></li>
+        <li><a href="https://www.researchgate.net/profile/Akash-Anand-8" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3h3.2c2 0 3.3 1.1 3.3 2.9 0 1.4-.8 2.4-2 2.8l2.4 4.3h-2.2l-2.1-4H8v4H6V3zm2 1.7v3h1.1c1 0 1.6-.6 1.6-1.5S10.1 4.7 9.1 4.7H8zM16.5 9c1.9 0 3.3 1.5 3.3 3.6S18.4 16 16.5 16s-3.3-1.4-3.3-3.5S14.6 9 16.5 9zm0 1.7c-.8 0-1.4.7-1.4 1.9s.6 1.9 1.4 1.9 1.4-.8 1.4-1.9-.6-1.9-1.4-1.9z"/></svg>ResearchGate</a></li>
+        <li><a href="https://github.com/anand97aakash" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 00-3.8 23.38c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.3.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 016 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.21.7.82.58A12 12 0 0012 .3"/></svg>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/akash-anand-62a7b7112/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 102.5 6 2.5 2.5 0 004.98 3.5zM3 8.98h4V21H3zM9 8.98h3.8v1.64h.05a4.2 4.2 0 013.77-2.07c4 0 4.75 2.65 4.75 6.1V21h-4v-5.4c0-1.29 0-2.95-1.8-2.95s-2.07 1.4-2.07 2.85V21H9z"/></svg>LinkedIn</a></li>
+        <li><a href="mailto:aanand37@wisc.edu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a></li>
+        <li><a href="assets/Akash_Anand_CV.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>CV (PDF)</a></li>
+      </ul>
+    </aside>
+
+    <!-- ================= MAIN ================= -->
+    <main class="main" id="main">
+      <div class="tabs" role="tablist" aria-label="Sections">
+        <button role="tab" id="tab-home" aria-controls="home" aria-selected="true" data-view="home">Home</button>
+        <button role="tab" id="tab-research" aria-controls="research" aria-selected="false" tabindex="-1" data-view="research">Research</button>
+        <button role="tab" id="tab-publications" aria-controls="publications" aria-selected="false" tabindex="-1" data-view="publications">Publications</button>
+        <button role="tab" id="tab-teaching" aria-controls="teaching" aria-selected="false" tabindex="-1" data-view="teaching">Talks &amp; teaching</button>
+        <button role="tab" id="tab-cv" aria-controls="cv" aria-selected="false" tabindex="-1" data-view="cv">CV</button>
+        <button role="tab" id="tab-contact" aria-controls="contact" aria-selected="false" tabindex="-1" data-view="contact">Contact</button>
+      </div>
+
+      <!-- ================= HOME ================= -->
+      <section class="view" id="home" role="tabpanel" aria-labelledby="tab-home" tabindex="0">
+        <p class="lead">I seek to understand where life thrives, what shapes its pattern, and how ecological knowledge can guide biodiversity conservation in a changing world.</p>
+        <div class="prose">
+          <p>I am a <strong>Postdoctoral Researcher</strong> and <strong>NASA FINESST Fellow</strong> in the Department of Forest and Wildlife Ecology at the University of Wisconsin–Madison, where I work in the <a href="https://silvis.forest.wisc.edu/" target="_blank" rel="noopener">SILVIS Lab</a> with Prof. Volker C. Radeloff. I completed my PhD in Forestry here in 2026 with a dissertation on artificial intelligence in biodiversity modeling.</p>
+          <p>I am fascinated by a deceptively simple question: <strong>why do species live where they do?</strong> Answering it well has never mattered more. As habitat loss and a warming climate redraw the map of life on Earth, the models we use to predict where species occur increasingly decide where <strong>conservation</strong> happens. I work to make those models sharper, more transparent, and more honest about what they can and cannot tell us.</p>
+          <p>I use Earth observation data, <strong>ecological modeling</strong>, and <strong>machine learning</strong> to understand biodiversity patterns and species persistence under rapid environmental change. In a recent <a href="https://www.pnas.org/doi/abs/10.1073/pnas.2514886123" target="_blank" rel="noopener">PNAS</a> study, we showed that convolutional neural networks can improve predictions by learning the spatial context around species occurrences, especially for rare and data-poor species. I also use <strong>explainable AI</strong> to map how the factors that predict where birds occur change from place to place, and I help build satellite indices for biodiversity science, such as the Dynamic Habitat Indices and the BioSat indices.</p>
+          <p>Before Madison, I trained in <strong>geoinformatics</strong> in India and worked with <strong>hyperspectral imagery</strong> of Himalayan and tropical ecosystems, mapping species diversity and estimating forest and mangrove "blue" carbon. Across all of it, I care about methods that are both rigorous and usable: accurate enough to trust, and transparent enough to act on.</p>
+          <p>See my <a href="#research">research</a> and <a href="#publications">publications</a> for more, or <a href="#contact">get in touch</a>.</p>
+        </div>
+        <div class="note">
+          <p>I'm open to collaborations on species distribution modeling, explainable AI, and satellite data for biodiversity conservation.</p>
+        </div>
+
+        <h3 class="sub">Recent news</h3>
+        <ul class="dated news">
+          <li><div class="when">Sep 2026</div><div><p>Started as a Postdoctoral Researcher in the SILVIS Lab, UW–Madison.</p></div></li>
+          <li><div class="when">2026</div><div><p>Completed my PhD in Forestry at UW–Madison with the dissertation <em>Artificial Intelligence in Biodiversity Modeling</em>.</p></div></li>
+          <li><div class="when">Jul 2026</div><div><p>Presented at the North American Congress for Conservation and Restoration in Milwaukee and the NASA Biosphere Team Meeting in College Park.</p></div></li>
+          <li><div class="when">2026</div><div><p><a href="https://doi.org/10.1016/j.rse.2026.115625" target="_blank" rel="noopener">The BioSat indices</a> for biodiversity science and conservation published in <em>Remote Sensing of Environment</em>.</p></div></li>
+          <li><div class="when">2026</div><div><p>Our paper showing that <a href="https://www.pnas.org/doi/abs/10.1073/pnas.2514886123" target="_blank" rel="noopener">CNNs outperform other presence-only species distribution models</a> published in <em>PNAS</em>.</p></div></li>
+          <li><div class="when">2026</div><div><p>Received the Helen H. Miller Award from the UW–Madison Graduate Committee.</p></div></li>
+        </ul>
+      </section>
+
+      <!-- ================= RESEARCH ================= -->
+      <section class="view" id="research" role="tabpanel" aria-labelledby="tab-research" tabindex="0" hidden>
+        <h2>Research</h2>
+        <p class="intro">My work sits where remote sensing, machine learning, and ecology meet. These are the threads that run through it.</p>
+        <div class="themes">
+          <article class="theme">
+            <svg class="tile" aria-hidden="true" focusable="false" viewBox="0 0 64 64" width="64" height="64" aria-label="Habitat patch with an occurrence point at its centre" shape-rendering="crispEdges"><path fill="#d6e6cc" d="M0 0h8v8h-8zM8 0h8v8h-8zM16 0h8v8h-8zM24 0h8v8h-8zM56 0h8v8h-8z"/><path fill="#86b889" d="M32 0h8v8h-8zM40 0h8v8h-8zM24 8h8v8h-8zM32 8h8v8h-8zM0 16h8v8h-8zM8 16h8v8h-8zM16 16h8v8h-8zM56 16h8v8h-8zM16 24h8v8h-8zM16 32h8v8h-8zM0 40h8v8h-8z"/><path fill="#b4d2a8" d="M48 0h8v8h-8zM0 8h8v8h-8zM8 8h8v8h-8zM16 8h8v8h-8zM48 8h8v8h-8zM56 8h8v8h-8zM0 24h8v8h-8zM8 24h8v8h-8zM0 32h8v8h-8zM8 32h8v8h-8z"/><path fill="#5a9a6e" d="M40 8h8v8h-8zM24 16h8v8h-8zM40 16h8v8h-8zM48 16h8v8h-8zM24 24h8v8h-8zM24 32h8v8h-8zM8 40h8v8h-8zM16 40h8v8h-8zM0 48h8v8h-8zM0 56h8v8h-8z"/><path fill="#3b7d57" d="M32 16h8v8h-8zM32 24h8v8h-8zM40 24h8v8h-8zM48 24h8v8h-8zM56 24h8v8h-8zM32 32h8v8h-8zM40 32h8v8h-8zM24 40h8v8h-8zM32 40h8v8h-8zM40 40h8v8h-8zM8 48h8v8h-8z"/><path fill="#2f6b4f" d="M48 32h8v8h-8zM56 32h8v8h-8zM48 40h8v8h-8zM56 40h8v8h-8zM24 48h8v8h-8zM32 48h8v8h-8zM40 48h8v8h-8zM48 48h8v8h-8zM56 48h8v8h-8zM8 56h8v8h-8zM40 56h8v8h-8zM48 56h8v8h-8zM56 56h8v8h-8z"/><path fill="#1f4a37" d="M16 48h8v8h-8zM16 56h8v8h-8zM24 56h8v8h-8zM32 56h8v8h-8z"/><rect x="8.5" y="8.5" width="47" height="47" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 2" shape-rendering="auto"/><circle cx="32" cy="32" r="4.2" fill="#fff" shape-rendering="auto"/><circle cx="32" cy="32" r="2.3" fill="#1c2521" shape-rendering="auto"/></svg>
+            <div>
+              <h3>Deep learning for species distribution models</h3>
+              <p>Most species distribution models see only the environmental values at a single point. Convolutional neural networks can learn from the landscape around each occurrence, and in a benchmark across many species and regions they outperformed other presence-only methods, especially for rare and data-poor species.</p>
+              <p class="rel">Related: <a href="https://www.pnas.org/doi/abs/10.1073/pnas.2514886123" target="_blank" rel="noopener">PNAS 2026</a>, <a href="https://github.com/anand97aakash/CNN_SDM" target="_blank" rel="noopener">CNN_SDM code</a></p>
+            </div>
+          </article>
+          <article class="theme">
+            <svg class="tile" aria-hidden="true" focusable="false" viewBox="0 0 64 64" width="64" height="64" aria-label="Map showing different predictors dominating in different areas" shape-rendering="crispEdges"><path fill="#3b7d57" d="M0 0h8v8h-8zM0 16h8v8h-8zM24 16h8v8h-8zM32 16h8v8h-8zM16 24h8v8h-8zM40 24h8v8h-8zM56 40h8v8h-8zM32 48h8v8h-8zM48 56h8v8h-8z"/><path fill="#2f6b4f" d="M8 0h8v8h-8zM0 8h8v8h-8zM16 8h8v8h-8zM8 16h8v8h-8zM24 24h8v8h-8zM24 32h8v8h-8zM32 32h8v8h-8zM40 40h8v8h-8zM48 40h8v8h-8zM48 48h8v8h-8z"/><path fill="#5a9a6e" d="M16 0h8v8h-8zM16 16h8v8h-8zM16 32h8v8h-8zM40 32h8v8h-8zM48 32h8v8h-8zM32 40h8v8h-8zM56 48h8v8h-8zM32 56h8v8h-8zM40 56h8v8h-8z"/><path fill="#86b889" d="M24 0h8v8h-8zM24 8h8v8h-8zM0 24h8v8h-8zM8 24h8v8h-8zM56 32h8v8h-8zM56 56h8v8h-8z"/><path fill="#6693ab" d="M32 0h8v8h-8zM32 8h8v8h-8zM56 8h8v8h-8zM48 16h8v8h-8zM8 32h8v8h-8zM0 40h8v8h-8zM0 48h8v8h-8zM24 48h8v8h-8zM0 56h8v8h-8z"/><path fill="#3f7491" d="M40 0h8v8h-8zM48 0h8v8h-8zM56 0h8v8h-8zM40 8h8v8h-8zM8 40h8v8h-8zM16 40h8v8h-8zM8 56h8v8h-8zM16 56h8v8h-8z"/><path fill="#1f4a37" d="M8 8h8v8h-8zM32 24h8v8h-8zM40 48h8v8h-8z"/><path fill="#2d5f78" d="M48 8h8v8h-8zM8 48h8v8h-8zM16 48h8v8h-8z"/><path fill="#93b6c8" d="M40 16h8v8h-8zM56 16h8v8h-8zM48 24h8v8h-8zM24 40h8v8h-8zM24 56h8v8h-8z"/><path fill="#c4d8e2" d="M56 24h8v8h-8zM0 32h8v8h-8z"/></svg>
+            <div>
+              <h3>Explainable AI for where and why species occur</h3>
+              <p>What predicts a bird's occurrence in one region can matter little in the next. I use explainable AI to produce location-specific explanations, mapping which habitat variables drive predictions where, and at which spatial scales.</p>
+              <p class="rel">Related: <a href="#publications">PNAS manuscript under review</a>, <a href="#teaching">talks</a> at IGARSS 2023, IALE-NA 2025 and the NASA Biosphere Team Meeting 2026</p>
+            </div>
+          </article>
+          <article class="theme">
+            <svg class="tile" aria-hidden="true" focusable="false" viewBox="0 0 64 64" width="64" height="64" aria-label="Smooth satellite habitat index layer" shape-rendering="crispEdges"><path fill="#3b7d57" d="M0 0h8v8h-8zM48 0h8v8h-8zM0 8h8v8h-8zM48 8h8v8h-8zM0 16h8v8h-8zM48 16h8v8h-8zM0 24h8v8h-8zM40 24h8v8h-8zM48 24h8v8h-8zM0 32h8v8h-8zM8 32h8v8h-8zM24 32h8v8h-8zM32 32h8v8h-8zM0 40h8v8h-8zM8 40h8v8h-8zM16 40h8v8h-8zM0 48h8v8h-8zM0 56h8v8h-8zM8 56h8v8h-8z"/><path fill="#2f6b4f" d="M8 0h8v8h-8zM40 0h8v8h-8zM8 8h8v8h-8zM8 16h8v8h-8zM40 16h8v8h-8zM8 24h8v8h-8zM16 24h8v8h-8zM32 24h8v8h-8zM16 32h8v8h-8z"/><path fill="#1f4a37" d="M16 0h8v8h-8zM24 0h8v8h-8zM32 0h8v8h-8zM16 8h8v8h-8zM24 8h8v8h-8zM32 8h8v8h-8zM40 8h8v8h-8zM16 16h8v8h-8zM24 16h8v8h-8zM32 16h8v8h-8zM24 24h8v8h-8z"/><path fill="#5a9a6e" d="M56 0h8v8h-8zM56 8h8v8h-8zM56 16h8v8h-8zM56 24h8v8h-8zM40 32h8v8h-8zM24 40h8v8h-8zM8 48h8v8h-8zM16 48h8v8h-8zM16 56h8v8h-8z"/><path fill="#86b889" d="M48 32h8v8h-8zM56 32h8v8h-8zM32 40h8v8h-8zM40 40h8v8h-8zM24 48h8v8h-8z"/><path fill="#b4d2a8" d="M48 40h8v8h-8zM56 40h8v8h-8zM32 48h8v8h-8zM24 56h8v8h-8z"/><path fill="#d6e6cc" d="M40 48h8v8h-8zM48 48h8v8h-8zM56 48h8v8h-8zM32 56h8v8h-8z"/><path fill="#eef3e6" d="M40 56h8v8h-8zM48 56h8v8h-8zM56 56h8v8h-8z"/></svg>
+            <div>
+              <h3>Satellite indices for biodiversity</h3>
+              <p>Ecological theory says productivity, its seasonality, and habitat structure shape where species thrive. With the SILVIS Lab I help turn that into satellite products: the Dynamic Habitat Indices from MODIS, VIIRS, Landsat and Sentinel-2, the BioSat indices, and scalogram habitat measures that capture spatial pattern across scales.</p>
+              <p class="rel">Related: <a href="https://doi.org/10.1016/j.rse.2026.115625" target="_blank" rel="noopener">BioSat indices</a>, <a href="https://www.sciencedirect.com/science/article/pii/S0034425725005036" target="_blank" rel="noopener">global DHIs</a>, <a href="https://www.sciencedirect.com/science/article/pii/S1470160X25002973" target="_blank" rel="noopener">Landsat and Sentinel-2 DHIs</a>, <a href="https://nsojournals.onlinelibrary.wiley.com/doi/full/10.1002/ecog.07389" target="_blank" rel="noopener">scalogram measures</a></p>
+            </div>
+          </article>
+          <article class="theme">
+            <svg class="tile" aria-hidden="true" focusable="false" viewBox="0 0 64 64" width="64" height="64" aria-label="Narrow spectral bands with a vegetation reflectance curve" shape-rendering="crispEdges"><rect x="0.00" y="0" width="4.30" height="64" fill="#d9e4ef"/><rect x="4.00" y="0" width="4.30" height="64" fill="#c3d6e6"/><rect x="8.00" y="0" width="4.30" height="64" fill="#cfe4c6"/><rect x="12.00" y="0" width="4.30" height="64" fill="#a9d19a"/><rect x="16.00" y="0" width="4.30" height="64" fill="#cfe4c6"/><rect x="20.00" y="0" width="4.30" height="64" fill="#e7dcc3"/><rect x="24.00" y="0" width="4.30" height="64" fill="#e9cfb8"/><rect x="28.00" y="0" width="4.30" height="64" fill="#e2c3b4"/><rect x="32.00" y="0" width="4.30" height="64" fill="#dfe8d8"/><rect x="36.00" y="0" width="4.30" height="64" fill="#c9dfc0"/><rect x="40.00" y="0" width="4.30" height="64" fill="#b6d5ab"/><rect x="44.00" y="0" width="4.30" height="64" fill="#a5cc9a"/><rect x="48.00" y="0" width="4.30" height="64" fill="#a0c995"/><rect x="52.00" y="0" width="4.30" height="64" fill="#a6cc9c"/><rect x="56.00" y="0" width="4.30" height="64" fill="#b2d2a8"/><rect x="60.00" y="0" width="4.30" height="64" fill="#c0dab6"/><polyline points="2.0,55.0 6.0,54.5 10.0,51.0 14.0,49.0 18.0,52.0 22.0,54.5 26.0,55.5 30.0,55.5 34.0,43.0 38.0,30.5 42.0,25.0 46.0,23.0 50.0,22.5 54.0,22.0 58.0,22.5 62.0,23.0" fill="none" stroke="#1f4a37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" shape-rendering="auto"/></svg>
+            <div>
+              <h3>Hyperspectral sensing of forests and carbon</h3>
+              <p>Before Madison, I worked with Hyperion, AVIRIS-NG and Sentinel data in India to estimate species diversity, foliar traits, above-ground biomass and mangrove blue carbon, including the Himalayan ecosystems project at Banaras Hindu University.</p>
+              <p class="rel">Related: <a href="https://www.mdpi.com/2072-4292/12/4/597" target="_blank" rel="noopener">Remote Sensing 2020</a>, <a href="https://www.sciencedirect.com/science/article/pii/S1474706521000838" target="_blank" rel="noopener">Physics and Chemistry of the Earth 2022</a>, <a href="https://doi.org/10.1117/1.JRS.16.042402" target="_blank" rel="noopener">JARS 2022</a></p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub">Software &amp; tools</h3>
+        <ul class="tools">
+          <li>
+            <h4><a href="https://github.com/anand97aakash/scalogram" target="_blank" rel="noopener">scalogram</a><span class="kind">R package</span></h4>
+            <p>Generates scalogram-based habitat measures that capture how habitat structure varies across spatial scales, to improve species abundance models. Accompanies Silveira et al. (2025), <em>Ecography</em>.</p>
+            <p class="meta">Install with <code>devtools::install_github("anand97aakash/scalogram")</code></p>
+          </li>
+          <li>
+            <h4><a href="https://github.com/anand97aakash/CNN_SDM" target="_blank" rel="noopener">CNN_SDM</a><span class="kind">R workflows</span></h4>
+            <p>Scripts for fitting convolutional neural network species distribution models from raster environmental data and occurrence records. Accompanies Anand et al. (2026), <em>PNAS</em>.</p>
+          </li>
+          <li>
+            <h4><a href="https://github.com/anand97aakash/Elephant-AID" target="_blank" rel="noopener">Elephant-AID</a><span class="kind">Python, Raspberry Pi</span></h4>
+            <p>A deployable machine-learning system for real-time acoustic detection of elephants, with optional SMS alerts, to support human–elephant conflict mitigation. Manuscript under review.</p>
+          </li>
+          <li>
+            <h4>Snapshot Wisconsin: Oh Deer<span class="kind">In development</span></h4>
+            <p>Machine-learning methods for automated wildlife detection and population dynamics from camera-trap imagery.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ================= PUBLICATIONS ================= -->
+      <section class="view" id="publications" role="tabpanel" aria-labelledby="tab-publications" tabindex="0" hidden>
+        <h2>Publications</h2>
+        <p class="intro">Peer-reviewed articles and book chapters, newest first. My name is highlighted. Full list and citations on <a href="https://scholar.google.com/citations?hl=en&amp;user=U-a5V24AAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
+        <div class="filter" role="group" aria-label="Filter publications">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="first" aria-pressed="false">First author</button>
+        </div>
+        <p class="filter-status" aria-live="polite"></p>
+
+        <div class="pub-section">
+          <h3 class="sub">Journal articles <span class="count" data-count></span></h3>
+          <!-- To add a paper: copy a <div class="pub">…</div> block into the right year. Add data-first to first-author papers. -->
+
+          <div class="yr-group"><div class="yr">2026</div><div>
+            <div class="pub" data-first>
+              <p class="pub-title">What predicts bird occurrences varies greatly in space and can be mapped with explainable AI<span class="badge">Under review</span></p>
+              <p class="authors"><span class="me">Anand, A.</span>, Buron, R. E., Persche, M. E., Pidgeon, A. M., Zuckerberg, B., Razenkova, E., &amp; Radeloff, V. C.</p>
+              <p class="venue"><em>Proceedings of the National Academy of Sciences</em></p>
+            </div>
+            <div class="pub" data-first>
+              <p class="pub-title"><a href="https://www.pnas.org/doi/abs/10.1073/pnas.2514886123" target="_blank" rel="noopener">Convolutional neural networks outperform other presence-only species distribution modeling algorithms</a></p>
+              <p class="authors"><span class="me">Anand, A.</span>, Deneu, B., &amp; Radeloff, V. C.</p>
+              <p class="venue"><em>Proceedings of the National Academy of Sciences</em>, 123(10), e2514886123 <a class="extra" href="https://github.com/anand97aakash/CNN_SDM" target="_blank" rel="noopener">Code</a></p>
+            </div>
+            <div class="pub">
+              <p class="pub-title"><a href="https://doi.org/10.1016/j.rse.2026.115625" target="_blank" rel="noopener">The BioSat indices designed for biodiversity science and conservation</a></p>
+              <p class="authors">Radeloff, V. C., Silveira, E. M. O., <span class="me">Anand, A.</span>, Liu, D., Carroll, K. A., Coops, N. C., … Pidgeon, A. M.</p>
+              <p class="venue"><em>Remote Sensing of Environment</em>, 346, 115625</p>
+            </div>
+            <div class="pub">
+              <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0034425725005036" target="_blank" rel="noopener">Global Dynamic Habitat Indices (DHIs) based on MODIS and VIIRS vegetation products</a></p>
+              <p class="authors">Liu, D., Silveira, E. M. O., Razenkova, E., <span class="me">Anand, A.</span>, … Radeloff, V. C.</p>
+              <p class="venue"><em>Remote Sensing of Environment</em>, 332, 115099</p>
+            </div>
+          </div></div>
+
+          <div class="yr-group"><div class="yr">2025</div><div>
+            <div class="pub">
+              <p class="pub-title"><a href="https://nsojournals.onlinelibrary.wiley.com/doi/full/10.1002/ecog.07389" target="_blank" rel="noopener">Scalogram habitat measures to predict bird abundance</a></p>
+              <p class="authors">Silveira, E. M. O., <span class="me">Anand, A.</span>, Pidgeon, A. M., Wood, E., Buron, R. E., … Radeloff, V. C.</p>
+              <p class="venue"><em>Ecography</em> <a class="extra" href="https://github.com/anand97aakash/scalogram" target="_blank" rel="noopener">R package</a></p>
+            </div>
+            <div class="pub">
+              <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0169204625002075" target="_blank" rel="noopener">Quantifying urban growth with 1970s Hexagon spy satellite imagery and Mask R-CNN building footprint detection</a></p>
+              <p class="authors">Schug, F., Kasraee, N. K., <span class="me">Anand, A.</span>, Rizayeva, A., Gorth-Price, M. T., Nita, M. D., &amp; Radeloff, V. C.</p>
+              <p class="venue"><em>Landscape and Urban Planning</em></p>
+            </div>
+            <div class="pub">
+              <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S1470160X25002973" target="_blank" rel="noopener">Medium-resolution Dynamic Habitat Indices from Landsat and Sentinel-2 satellite imagery</a></p>
+              <p class="authors">Razenkova, E., Lewińska, K. E., <span class="me">Anand, A.</span>, … Radeloff, V. C.</p>
+              <p class="venue"><em>Ecological Indicators</em></p>
+            </div>
+            <div class="pub">
+              <p class="pub-title"><a href="https://link.springer.com/article/10.1007/s10980-025-02081-5" target="_blank" rel="noopener">Landscape scale effects of primary productivity on forest bird species occurrence and abundance in Argentina</a></p>
+              <p class="authors">Olah, A., Radeloff, V. C., <span class="me">Anand, A.</span>, … Pidgeon, A. M.</p>
+              <p class="venue"><em>Landscape Ecology</em></p>
+            </div>
+          </div></div>
+
+          <div class="yr-group"><div class="yr">2024</div><div>
+            <div class="pub">
+              <p class="pub-title"><a href="https://doi.org/10.1098/rspb.2024.1908" target="_blank" rel="noopener">Global analysis of acoustic frequency characteristics in birds</a></p>
+              <p class="authors">Sagar, H. S. S. C., <span class="me">Anand, A.</span>, Persche, M., Pidgeon, A. M., Zuckerberg, B., Şekercioğlu, Ç. H., &amp; Burivalova, Z.</p>
+              <p class="venue"><em>Proceedings of the Royal Society B</em></p>
+            </div>
+          </div></div>
+
+          <div class="yr-group"><div class="yr">2022</div><div>
+            <div class="pub" data-first>
+              <p class="pub-title"><a href="https://doi.org/10.1117/1.JRS.16.042402" target="_blank" rel="noopener">Assessing the niche of <i>Rhododendron arboreum</i> using entropy and machine learning algorithms: role of atmospheric, ecological, and hydrological variables</a></p>
+              <p class="authors"><span class="me">Anand, A.</span>, Srivastava, P. K., Pandey, P. C., Khan, M. L., &amp; Behera, M. D.</p>
+              <p class="venue"><em>Journal of Applied Remote Sensing</em>, 16, 042402</p>
+            </div>
+            <div class="pub">
+              <p class="pub-title"><a href="https://doi.org/10.1080/10106049.2022.2036824" target="_blank" rel="noopener">Tree's detection &amp; health's assessment from ultra-high resolution UAV imagery and deep learning</a></p>
+              <p class="authors">Șandric, I., Irimia, R., Petropoulos, G. P., <span class="me">Anand, A.</span>, Srivastava, P. K., … Kalivas, D.</p>
+              <p class="venue"><em>Geocarto International</em>, 37, 10459–10479</p>
+            </div>
+            <div class="pub" data-first>
+              <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S1474706521000838" target="_blank" rel="noopener">Optimal band characterization in reformation of hyperspectral indices for species diversity estimation</a></p>
+              <p class="authors"><span class="me">Anand, A.</span>, Malhi, R. K. M., Srivastava, P. K., Singh, P., Mudaliar, A. N., Petropoulos, G. P., &amp; Kiran, G. S.</p>
+              <p class="venue"><em>Physics and Chemistry of the Earth</em>, 126, 103040</p>
+            </div>
+            <div class="pub">
+              <p class="pub-title"><a href="https://doi.org/10.1016/j.asr.2021.03.035" target="_blank" rel="noopener">Synergistic evaluation of Sentinel 1 and 2 for biomass estimation in a tropical forest of India</a></p>
+              <p class="authors">Malhi, R. K. M., <span class="me">Anand, A.</span>, Srivastava, P. K., Chaudhary, S. K., Pandey, M. K., … Kiran, G. S.</p>
+              <p class="venue"><em>Advances in Space Research</em>, 69, 1752–1767</p>
+            </div>
+            <div class="pub">
+              <p class="pub-title"><a href="https://doi.org/10.1080/10106049.2020.1870167" target="_blank" rel="noopener">Band selection algorithms for foliar trait retrieval using AVIRIS-NG: a comparison of feature based attribute evaluators</a></p>
+              <p class="authors">Malhi, R. K. M., Pandey, M. K., <span class="me">Anand, A.</span>, Srivastava, P. K., Petropoulos, G. P., … Bhattacharya, B.</p>
+              <p class="venue"><em>Geocarto International</em>, 37, 4071–4087</p>
+            </div>
+          </div></div>
+
+          <div class="yr-group"><div class="yr">2020</div><div>
+            <div class="pub" data-first>
+              <p class="pub-title"><a href="https://www.mdpi.com/2072-4292/12/4/597" target="_blank" rel="noopener">Use of Hyperion for mangrove forest carbon stock assessment in Bhitarkanika Forest Reserve: a contribution towards the Blue Carbon Initiative</a></p>
+              <p class="authors"><span class="me">Anand, A.</span>, Pandey, P. C., Petropoulos, G. P., Pavlides, A., Srivastava, P. K., Sharma, J. K., &amp; Malhi, R. K. M.</p>
+              <p class="venue"><em>Remote Sensing</em>, 12, 597</p>
+            </div>
+            <div class="pub">
+              <p class="pub-title"><a href="https://doi.org/10.1007/s42965-020-00068-8" target="_blank" rel="noopener">Synergetic use of in situ and hyperspectral data for mapping species diversity and above ground biomass in Shoolpaneshwar Wildlife Sanctuary, Gujarat</a></p>
+              <p class="authors">Malhi, R. K. M., <span class="me">Anand, A.</span>, Mudaliar, A. N., Pandey, P. C., Srivastava, P. K., &amp; Kiran, G. S.</p>
+              <p class="venue"><em>Tropical Ecology</em>, 61, 106–115</p>
+            </div>
+          </div></div>
+        </div>
+
+        <div class="pub-section">
+          <h3 class="sub">Book chapters <span class="count" data-count></span></h3>
+          <div class="yr-group"><div class="yr">2022</div><div>
+            <div class="pub" data-first>
+              <p class="pub-title">Sentinel SAR and in-situ–based high-resolution above-ground carbon stock estimation in the open forests of Ramgarh District</p>
+              <p class="authors"><span class="me">Anand, A.</span></p>
+              <p class="venue"><em>Research Anthology on Ecosystem Conservation and Preserving Biodiversity</em>, IGI Global</p>
+            </div>
+          </div></div>
+          <div class="yr-group"><div class="yr">2021</div><div>
+            <div class="pub" data-first>
+              <p class="pub-title">GIS-based analysis for soil moisture estimation via kriging with external drift</p>
+              <p class="authors"><span class="me">Anand, A.</span>, Singh, P., Srivastava, P. K., &amp; Gupta, M.</p>
+              <p class="venue"><em>Agricultural Water Management</em>, Academic Press</p>
+            </div>
+          </div></div>
+          <div class="yr-group"><div class="yr">2020</div><div>
+            <div class="pub">
+              <p class="pub-title">Revisiting hyperspectral remote sensing: origin, processing, applications and way forward</p>
+              <p class="authors">Srivastava, P. K., Malhi, R. K. M., Pandey, P. C., <span class="me">Anand, A.</span>, …</p>
+              <p class="venue"><em>Hyperspectral Remote Sensing</em>, Elsevier</p>
+            </div>
+          </div></div>
+        </div>
+      </section>
+
+      <!-- ================= TALKS & TEACHING ================= -->
+      <section class="view" id="teaching" role="tabpanel" aria-labelledby="tab-teaching" tabindex="0" hidden>
+        <h2>Talks &amp; teaching</h2>
+        <p class="intro">I enjoy teaching applied machine learning and remote sensing to ecologists and geospatial scientists.</p>
+
+        <h3 class="sub">Invited lectures &amp; training</h3>
+        <ul class="dated">
+          <li><div class="when">Mar 2025</div><div><h4>Introduction to convolutional neural networks for satellite data and ecology</h4><p>Geo-Webinar organised by the SILVIS Lab, UW–Madison, and the Mongolian Geospatial Association.</p></div></li>
+          <li><div class="when">Mar 2021</div><div><h4>Species distribution modelling using R</h4><p>Hands-on training at an online workshop, Institute of Environment and Sustainable Development, Banaras Hindu University.</p></div></li>
+        </ul>
+
+        <h3 class="sub">Conference presentations <span class="count">15, 9 as first author</span></h3>
+        <div class="yr-group"><div class="yr">2026</div><div>
+          <div class="pub"><p class="pub-title">Contrasting occurrence, abundance, and reproductive success as a basis for species distribution modelling</p><p class="authors"><span class="me">Anand, A.</span>, Pidgeon, A. M., Persche, M., Buron, R. E., Zuckerberg, B., &amp; Radeloff, V. C.</p><p class="venue"><em>North American Congress for Conservation and Restoration</em>, Milwaukee, WI, July</p></div>
+          <div class="pub"><p class="pub-title">Location-specific explanations of species occurrences</p><p class="authors"><span class="me">Anand, A.</span>, Buron, R. E., Persche, M., Pidgeon, A. M., Zuckerberg, B., Razenkova, E., &amp; Radeloff, V. C.</p><p class="venue"><em>NASA Biosphere Team Meeting</em>, College Park, MD, July</p></div>
+        </div></div>
+        <div class="yr-group"><div class="yr">2025</div><div>
+          <div class="pub"><p class="pub-title">Convolutional neural networks outperform all other species distribution models</p><p class="authors"><span class="me">Anand, A.</span>, Deneu, B., &amp; Radeloff, V. C.</p><p class="venue"><em>NASA Biodiversity and Ecological Conservation Science Team Meeting</em>, Washington, DC, May</p></div>
+          <div class="pub"><p class="pub-title">The Dynamic Habitat Indices from Terra, Aqua, Suomi NPP and JPSS data for biodiversity science and conservation</p><p class="authors"><span class="me">Anand, A.</span>, Liu, D., Radeloff, V. C., Silveira, E., Razenkova, E., Pidgeon, A. M., … Ives, A.</p><p class="venue"><em>NASA Biodiversity and Ecological Conservation Science Team Meeting</em>, Washington, DC, May</p></div>
+          <div class="pub"><p class="pub-title">Explainable AI for multi-scale insights into bird habitat selection</p><p class="authors"><span class="me">Anand, A.</span>, Persche, M., Pidgeon, A., &amp; Radeloff, V. C.</p><p class="venue"><em>International Association for Landscape Ecology – North America</em>, Raleigh, NC, April</p></div>
+          <div class="pub"><p class="pub-title">Factors and spatial scales associated with building loss in wetland fires</p><p class="authors">Wirth, P., Syphard, A., MacKenzy, G. P., <span class="me">Anand, A.</span>, Silveira, E., Mockrin, M., &amp; Radeloff, V. C.</p><p class="venue"><em>Center for Ecology and the Environment Spring Symposium</em>, Madison, WI, April</p></div>
+        </div></div>
+        <div class="yr-group"><div class="yr">2024</div><div>
+          <div class="pub"><p class="pub-title">Grassland degradation in Mongolia based on 37 years of Landsat data, spectral unmixing and pathway analysis of cumulative endmember fractions</p><p class="authors">Nasanbat, E., Lewińska, K. E., <span class="me">Anand, A.</span>, … Radeloff, V. C.</p><p class="venue"><em>American Geophysical Union Fall Meeting</em>, Washington, DC, December</p></div>
+          <div class="pub"><p class="pub-title">Trends of global human activity and their impact on vegetation greenness</p><p class="authors">Liu, D., Schug, F., <span class="me">Anand, A.</span>, Stephens, C., Rizayeva, A., &amp; Radeloff, V. C.</p><p class="venue"><em>American Geophysical Union Fall Meeting</em>, Washington, DC, December</p></div>
+          <div class="pub"><p class="pub-title">Landscape scale effects of dynamic habitat indices on bird species richness and abundance in Argentina</p><p class="authors">Olah, A. M., Radeloff, V. C., <span class="me">Anand, A.</span>, … Pidgeon, A. M.</p><p class="venue"><em>Ecological Society of America Annual Meeting</em>, Long Beach, CA</p></div>
+          <div class="pub"><p class="pub-title">Multiple spatial scales, long-term trends, and synchrony of the dynamic habitat indices and bird populations</p><p class="authors">Radeloff, V. C., Silveira, E., Buron, R., <span class="me">Anand, A.</span>, … Hobi, M.</p><p class="venue"><em>NASA Biodiversity and Ecological Forecasting Science Team Meeting</em>, Silver Spring, MD, May</p></div>
+        </div></div>
+        <div class="yr-group"><div class="yr">2023</div><div>
+          <div class="pub"><p class="pub-title">Implementation of explainable AI to map hierarchical habitat selection in birds</p><p class="authors"><span class="me">Anand, A.</span>, Radeloff, V. C., Pidgeon, A., Buron, R., Razenkova, E., &amp; Timmer, J.</p><p class="venue"><em>IEEE International Geoscience and Remote Sensing Symposium (IGARSS)</em>, Pasadena, CA</p></div>
+          <div class="pub"><p class="pub-title">Multiple spatial scales, long-term trends, and synchrony of the dynamic habitat indices and bird populations</p><p class="authors">Radeloff, V. C., Silveira, E., Buron, R., <span class="me">Anand, A.</span>, … Hobi, M.</p><p class="venue"><em>NASA Biodiversity and Ecological Forecasting Science Team Meeting</em>, College Park, MD, May</p></div>
+        </div></div>
+        <div class="yr-group"><div class="yr">2020</div><div>
+          <div class="pub"><p class="pub-title">Estimation and generation of carbon stock product using machine learning algorithm through invocation of cloud-based web services</p><p class="authors"><span class="me">Anand, A.</span>, Chaudhary, S. K., Pandey, M. K., Gupta, A., Singh, P., &amp; Srivastava, P. K.</p><p class="venue"><em>ISRS-ISG National Symposium</em>, SAC-ISRO, Ahmedabad, India</p></div>
+        </div></div>
+        <div class="yr-group"><div class="yr">2019</div><div>
+          <div class="pub"><p class="pub-title">Earth observation and analytical hierarchy process based fusion technique to model regional forest fire risk</p><p class="authors"><span class="me">Anand, A.</span>, Srivastava, P. K., Pandey, P. C., &amp; Malhi, R. K. M.</p><p class="venue"><em>EGU General Assembly</em>, Vienna</p></div>
+        </div></div>
+        <div class="yr-group"><div class="yr">2018</div><div>
+          <div class="pub"><p class="pub-title">Estimation of above ground biomass for assessing the total carbon stock within the forest cover of Ramgarh District using Sentinel 1 SAR data</p><p class="authors"><span class="me">Anand, A.</span>, Srivastava, P. K., Lal, K., &amp; Pandey, P. C.</p><p class="venue"><em>International Conference on Environmental Challenges and Sustainability</em>, Ranchi, India</p></div>
+        </div></div>
+      </section>
+
+      <!-- ================= CV ================= -->
+      <section class="view" id="cv" role="tabpanel" aria-labelledby="tab-cv" tabindex="0" hidden>
+        <h2>Curriculum vitae</h2>
+        <p class="intro">Highlights below. The PDF has the complete record.</p>
+        <a class="cv-btn" href="assets/Akash_Anand_CV.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Download CV (PDF, Sept 2026)</a>
+
+        <h3 class="sub">Positions</h3>
+        <ul class="dated">
+          <li><div class="when">2026 – present</div><div><h4>Postdoctoral Researcher &amp; NASA FINESST Fellow</h4><p>Department of Forest and Wildlife Ecology, University of Wisconsin–Madison. Advisor: Volker C. Radeloff.</p></div></li>
+          <li><div class="when">2019 – 2021</div><div><h4>Junior Research Fellow, Banaras Hindu University</h4><p>Institute of Environment and Sustainable Development. Project: Hyperspectral imaging for sharper definitions of the Himalayan ecosystems and its high-value plant species under climate uncertainties.</p></div></li>
+        </ul>
+
+        <h3 class="sub">Education</h3>
+        <ul class="dated">
+          <li><div class="when">2021 – 2026</div><div><h4>PhD in Forestry, University of Wisconsin–Madison</h4><p>Department of Forest and Wildlife Ecology. Advisor: Volker C. Radeloff.</p><p>Dissertation: <em>Artificial Intelligence in Biodiversity Modeling</em></p></div></li>
+          <li><div class="when">2014 – 2019</div><div><h4>Integrated Bachelor and Master in Geoinformatics</h4><p>Department of Geoinformatics, Central University of Jharkhand, India.</p></div></li>
+        </ul>
+
+        <h3 class="sub">Fellowships &amp; awards</h3>
+        <ul class="dated">
+          <li><div class="when">2024 – 2027</div><div><h4>NASA FINESST Fellowship</h4><p>Future Investigators in NASA Earth and Space Science and Technology. <span class="amt">$150,000</span></p></div></li>
+          <li><div class="when">2026</div><div><h4>Helen H. Miller Award</h4><p>Graduate Committee, UW–Madison. <span class="amt">$1,000</span></p></div></li>
+          <li><div class="when">2026</div><div><h4>Graduate Student Travel Award</h4><p>Department of Forest and Wildlife Ecology, UW–Madison. <span class="amt">$600</span></p></div></li>
+          <li><div class="when">2025</div><div><h4>NASA-MSU Professional Enhancement Award</h4><p>International Association for Landscape Ecology – North America. <span class="amt">$800</span></p></div></li>
+          <li><div class="when">2025</div><div><h4>Thomas O'Brien Award</h4><p>Graduate Committee, UW–Madison. <span class="amt">$1,000</span></p></div></li>
+          <li><div class="when">2025</div><div><h4>UW–Madison Student Research Grant</h4><p>Awarded through the Wisconsin Scholarship Hub (WiSH). <span class="amt">$600</span></p></div></li>
+          <li><div class="when">2023</div><div><h4>Travel Award, IEEE GRSS IADF School on Computer Vision for Earth Observation</h4><p>IEEE Geoscience and Remote Sensing Society. <span class="amt">€500</span></p></div></li>
+        </ul>
+
+        <h3 class="sub">Workshops &amp; training</h3>
+        <ul class="dated">
+          <li><div class="when">2026</div><div><h4>Team lead, Machine Learning Marathon</h4><p>University of Wisconsin–Madison.</p></div></li>
+          <li><div class="when">Feb 2021</div><div><h4>Applied Deep Learning, Computer Vision &amp; NLP with Python</h4><p>10-day training by Eduxlabs and E-Cell, IIT Hyderabad.</p></div></li>
+          <li><div class="when">Jan 2020</div><div><h4>Techniques in Hyperspectral Data Analysis and Processing</h4><p>2nd National Workshop, Institute of Environment and Sustainable Development and IIT (BHU), Varanasi.</p></div></li>
+          <li><div class="when">Jan 2020</div><div><h4>High Performance Computing</h4><p>Workshop by BHU, IIT (BHU) and C-DAC at the DST-Centre for Interdisciplinary Mathematical Sciences, Varanasi.</p></div></li>
+          <li><div class="when">Oct 2018</div><div><h4>Calibration and Validation of Satellite Sensors and Derived Products</h4><p>One-week TREES programme, Space Applications Centre (SAC), ISRO, Ahmedabad.</p></div></li>
+          <li><div class="when">Aug 2017</div><div><h4>Popularization of Remote Sensing Based Maps &amp; Geospatial Information</h4><p>National workshop by ISRS and ISRO.</p></div></li>
+        </ul>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="view" id="contact" role="tabpanel" aria-labelledby="tab-contact" tabindex="0" hidden>
+        <h2>Get in touch</h2>
+        <p class="intro">If your work touches biodiversity, remote sensing, or applied AI, I'd love to hear from you, whether about a collaboration, data, or an idea.</p>
+        <ul class="contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:aanand37@wisc.edu">aanand37@wisc.edu</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.2-7-11a7 7 0 0114 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>SILVIS Lab, Department of Forest and Wildlife Ecology<br/>University of Wisconsin–Madison, Madison, WI, USA</span></li>
+          <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3L1 9l11 6 9-4.9V17h2V9L12 3z"/></svg><span><a href="https://scholar.google.com/citations?hl=en&amp;user=U-a5V24AAAAJ" target="_blank" rel="noopener">Google Scholar</a>, <a href="https://orcid.org/0000-0003-1086-5676" target="_blank" rel="noopener">ORCID</a>, <a href="https://github.com/anand97aakash" target="_blank" rel="noopener">GitHub</a></span></li>
+        </ul>
+      </section>
+
+      <footer>
+        <span>© 2026 Akash Anand</span>
+        <span>Last updated November 2026</span>
+      </footer>
+    </main>
+  </div>
+</div>
+
+<script>
+(function(){
+  const tablist = document.querySelector('[role="tablist"]');
+  const tabs = [...tablist.querySelectorAll('[role="tab"]')];
+  const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+  const ids = new Set(panels.map(p => p.id));
+  const main = document.querySelector('.main');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function show(name, opts){
+    opts = opts || {};
+    if(!ids.has(name)) name = 'home';
+    tabs.forEach(t => {
+      const on = t.dataset.view === name;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      if(on){
+        // keep the active tab visible in the horizontally scrolling bar (mobile) without moving the page
+        const left = t.offsetLeft - tablist.offsetLeft - 12;
+        if(left < tablist.scrollLeft || t.offsetLeft + t.offsetWidth > tablist.scrollLeft + tablist.clientWidth + tablist.offsetLeft){
+          tablist.scrollTo({left: left, behavior: reduce ? 'auto' : 'smooth'});
+        }
+        if(opts.focus) t.focus();
+      }
+    });
+    panels.forEach(p => { p.hidden = p.id !== name; });
+    if(opts.push){
+      history.pushState(null, '', name === 'home' ? location.pathname + location.search : '#' + name);
+    }
+    // Only scroll when the reader is below the top of the content, never on first load
+    if(opts.scroll && main.getBoundingClientRect().top < 0){
+      main.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'});
+    }
+  }
+
+  tablist.addEventListener('click', e => {
+    const t = e.target.closest('[role="tab"]');
+    if(t) show(t.dataset.view, {push: true, scroll: true});
+  });
+
+  // Arrow-key navigation between tabs (WAI-ARIA tabs pattern)
+  tablist.addEventListener('keydown', e => {
+    const i = tabs.indexOf(document.activeElement);
+    if(i < 0) return;
+    let j = null;
+    if(e.key === 'ArrowRight') j = (i + 1) % tabs.length;
+    else if(e.key === 'ArrowLeft') j = (i - 1 + tabs.length) % tabs.length;
+    else if(e.key === 'Home') j = 0;
+    else if(e.key === 'End') j = tabs.length - 1;
+    if(j === null) return;
+    e.preventDefault();
+    show(tabs[j].dataset.view, {push: true, focus: true});
+  });
+
+  // In-page links such as href="#publications" open the matching tab
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    if(!a) return;
+    const name = a.getAttribute('href').slice(1);
+    if(ids.has(name)){ e.preventDefault(); show(name, {push: true, scroll: true}); }
+  });
+
+  window.addEventListener('popstate', () => show(location.hash.slice(1) || 'home'));
+  show(location.hash.slice(1) || 'home');
+
+  // ---- Publications: counts + first-author filter ----
+  const pubPanel = document.getElementById('publications');
+  const pubs = [...pubPanel.querySelectorAll('.pub')];
+  const status = pubPanel.querySelector('.filter-status');
+  const buttons = [...pubPanel.querySelectorAll('[data-filter]')];
+
+  function updateCounts(){
+    pubPanel.querySelectorAll('.pub-section').forEach(sec => {
+      const visible = sec.querySelectorAll('.pub:not([hidden])').length;
+      sec.querySelector('[data-count]').textContent = visible;
+      sec.querySelectorAll('.yr-group').forEach(g => { g.hidden = !g.querySelector('.pub:not([hidden])'); });
+    });
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => {
+    const firstOnly = btn.dataset.filter === 'first';
+    buttons.forEach(b => b.setAttribute('aria-pressed', b === btn));
+    pubs.forEach(p => { p.hidden = firstOnly && !p.hasAttribute('data-first'); });
+    updateCounts();
+    const n = pubs.filter(p => !p.hidden).length;
+    status.textContent = firstOnly ? 'Showing ' + n + ' first-author works of ' + pubs.length + '.' : '';
+  }));
+  updateCounts();
+})();
+</script>
+</body>
+</html>
